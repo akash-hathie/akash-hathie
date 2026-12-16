@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Akash 👋
 
-<!--
-**akash-hathie/akash-hathie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I manage identity and access in Azure by day, and build (and break) 
+things in my homelab to understand the security underneath it.
 
-Here are some ideas to get you started:
+## 🎓 Education
+- **B.S. in Cybersecurity and Information Assurance**, Western Governors University (expected January 2028)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🏅 Certifications
+- **Microsoft Certified: Identity and Access Administrator Associate (SC-300)**
+- **Comptia Security+**
+
+## 🔭 Currently working on
+- **nxolabs**: segmented home network with OPNsense, Proxmox, and VLANs
+- **Hybrid identity lab**: on-prem Active Directory synced to Microsoft Entra ID
+- **Access controls**: Conditional Access, MFA, and SSO for enterprise apps in my own tenant
+- **Identity lifecycle automation**: joiner/mover/leaver workflows and SCIM provisioning
+- **Okta Workflows**: automating identity tasks across connected apps
+
+## 🛠️ Skills
+Active Directory · Microsoft Entra ID · Hybrid Identity · Conditional Access · 
+MFA · SSO (SAML/OIDC) · SCIM · Okta Workflows · Azure · PowerShell · 
+OPNsense · Proxmox · VLANs · Network Segmentation
+
+## 📫 Connect
+[https://www.linkedin.com/in/akash-hathie-3b80251a7]
