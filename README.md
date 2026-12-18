@@ -1,7 +1,6 @@
 # Hi, I'm Akash 👋
 
-I manage identity and access in Azure by day, and build (and break) 
-things in my homelab to understand the security underneath it.
+##Identity and Access Management analyst for a large scale hybrid enterprise infrastructure by day, building and breaking my own infrastructure by night.##
 
 ## 🎓 Education
 - **B.S. in Cybersecurity and Information Assurance**, Western Governors University (expected January 2028)
