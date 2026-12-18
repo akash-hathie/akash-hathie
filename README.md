@@ -2,7 +2,6 @@
 
 ## Identity and Access Management analyst for a large scale hybrid enterprise infrastructure by day, building and breaking my own infrastructure by night. ##
 
-
 ## 🎓 Education
 - **B.S. in Cybersecurity and Information Assurance**, Western Governors University (expected January 2028)
 
